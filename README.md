@@ -1,0 +1,1 @@
+# douyin-original-resolver
